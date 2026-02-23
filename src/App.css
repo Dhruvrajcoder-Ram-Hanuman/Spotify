@@ -1,38 +1,115 @@
-.App {
-  text-align: center;
+*{
+  margin:0;
+  padding:0;
+  scrollbar-width:none;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{background-color: black;}
+    .Navbar{
+      padding-top:8px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 64px;
+      background-color: black;
+      width: 100%;
+      padding: 8px 20px;
+      z-index: 999;
+    }
+  .input{
+  margin:16px;
+  background-color: #2A2A2A;
+  width: 474px;
+  height: 40px;
+  color: white;
+  border-radius: 24px;
+  border: 2px solid transparent;
+  padding-left: 12px;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.Nava{
+  color:#B3B3B3;
+  font-weight: bold;
+  text-decoration: none;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.Nava:hover{
+  cursor: pointer;
   color: white;
 }
+.navr{
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 12px;
+}
+.list{
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+.list1{
+  color:#B3B3B3;
+  margin-right: 40px;
+  font-weight: bold;
+}
+.list1:hover{text-decoration: underline;cursor:pointer}
+.list2:hover{text-decoration: underline;cursor:pointer}
 
-.App-link {
-  color: #61dafb;
+  .list2{color:white;font-size: 32px;font-weight: bold;}
+
+.Content{
+  margin: 80px auto auto 200px;
+  scrollbar-width: auto;
+}
+.Trend{
+  background-color: black;
+  height: fit-content;
+  padding: 10px;
+  /* margin-top: 80px; */
+}
+.Trend:hover{
+  cursor: pointer;
+  background-color: #282828;
+  transform: scale(1.05);
+}
+.Trending{
+  display:flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  gap:20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.Trend {
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.butt{
+  position: relative;
+}
+
+.play {
+  position: absolute;
+  bottom: 80px;
+  right: 10px;
+  background-color: green;
+  color: black;
+  height: 50px;
+  width:50px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(10px);
+  transition: 0.3s ease;
+  z-index: 0;
+}
+
+
+.Grid{
+  display: grid;
+  grid-template-columns: auto auto auto auto auto auto;
 }
